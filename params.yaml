@@ -1,0 +1,53 @@
+# ============================================================
+# PDAC scRNA-seq Analysis — Global Parameters
+# GSE155698 (Peng et al., 2019)
+# Update these as you tune your analysis
+# ============================================================
+
+dataset:
+  geo_accession: "GSE155698"
+  paper: "Peng et al. 2019, Cell Research"
+  n_cells_expected: ~57000
+  conditions: ["tumour", "normal", "adjacent"]
+
+qc:
+  min_genes: 200          # min genes per cell
+  max_genes: 6000         # max genes (remove doublets/multiplets)
+  min_cells: 3            # min cells a gene must appear in
+  max_pct_mito: 25        # max mitochondrial % — PDAC tumour cells can be higher
+  scrublet_threshold: 0.25  # doublet score cutoff
+
+normalisation:
+  method: "scran"         # or "scanpy_default" (log1p + scale)
+  target_sum: 10000       # for scanpy normalise_total
+  log_transform: true
+
+feature_selection:
+  n_hvgs: 3000            # highly variable genes
+  hvg_method: "seurat_v3"
+  min_mean: 0.0125
+  max_mean: 3
+  min_disp: 0.5
+
+dimensionality_reduction:
+  n_pcs: 50               # PCs to compute
+  n_pcs_use: 30           # PCs to use for neighbours
+  n_neighbors: 15
+  umap_min_dist: 0.3
+
+clustering:
+  method: "leiden"
+  resolution: 0.8         # start here, tune after seeing UMAP
+  random_state: 42
+
+batch_correction:
+  method: "harmony"       # or "scvi", "bbknn"
+  batch_key: "sample"     # column in adata.obs
+
+annotation:
+  method: "celltypist"    # + manual marker gene validation
+  model: "Immune_All_Low.pkl"
+
+reproducibility:
+  random_seed: 42
+  anndata_compression: 9

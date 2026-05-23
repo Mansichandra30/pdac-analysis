@@ -1,0 +1,24 @@
+# Data — too large for git, use Zenodo/DVC
+data/raw/
+data/processed/*.h5ad
+
+# Keep external marker lists and small reference files
+!data/external/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+.env
+*.egg-info/
+
+# R
+.Rhistory
+.RData
+
+# System
+.DS_Store
+*.swp
