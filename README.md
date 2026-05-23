@@ -12,10 +12,6 @@ Pancreatic ductal adenocarcinoma has a 12% five-year survival rate one of the wo
 
 ---
 
-> **Note:** This project is actively being built over 8 weeks. README will be updated as each analysis phase is completed.
-
----
-
 ## Project Overview
 
 Pancreatic ductal adenocarcinoma (PDAC) is one of the most lethal cancers, with a 5-year survival rate below 12%. A major challenge is its highly heterogeneous tumour microenvironment different cell types interact to drive tumour growth, immune evasion, and therapy resistance.
