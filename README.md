@@ -7,7 +7,7 @@ Pancreatic ductal adenocarcinoma has a 12% five-year survival rate one of the wo
 > An end-to-end scRNA-seq pipeline mapping cell type heterogeneity in pancreatic cancer from raw counts to annotated cell atlas, with cloud-native Nextflow + AWS Batch architecture.
 
 ![Python](https://img.shields.io/badge/Python-3.11-blue)
-![Scanpy](https://img.shields.io/badge/Scanpy-1.9.8-green)
+![Scanpy](https://img.shields.io/badge/Scanpy-1.10.4-green)
 ![Status](https://img.shields.io/badge/Status-In%20Progress-orange)
 
 ---
@@ -30,8 +30,9 @@ This project applies single-cell RNA sequencing (scRNA-seq) analysis to the publ
 | Accession | GSE155698 |
 | Source | NCBI Gene Expression Omnibus |
 | Paper | Peng et al. (2019) Cell Reports |
-| Cells | 57,530 |
-| Samples | 24 PDAC tumour + 11 normal pancreas |
+| Cells | 58,511 |
+| Samples | 17 PDAC tumour + 3 adjacent normal (20 total)|
+| Excluded   | PDAC_TISSUE_14, PDAC_TISSUE_16 — corrupted downloads |
 | Species | Human |
 
 See `data/README.md` for download instructions.
@@ -41,7 +42,7 @@ See `data/README.md` for download instructions.
 | Category | Tools |
 |---|---|
 | Language | Python 3.11 |
-| scRNA-seq Analysis | Scanpy, AnnData |
+| scRNA-seq Analysis | Scanpy 1.10.4, AnnData |
 | Doublet Detection | Scrublet |
 | Pipeline Orchestration | Nextflow |
 | Cloud Storage | AWS S3 |
