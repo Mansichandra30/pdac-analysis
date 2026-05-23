@@ -8,8 +8,6 @@ Pancreatic ductal adenocarcinoma has a 12% five-year survival rate one of the wo
 
 ![Python](https://img.shields.io/badge/Python-3.11-blue)
 ![Scanpy](https://img.shields.io/badge/Scanpy-1.10.4-green)
-![Status](https://img.shields.io/badge/Status-In%20Progress-orange)
-
 ---
 
 ## Project Overview
