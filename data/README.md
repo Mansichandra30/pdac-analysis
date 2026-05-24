@@ -12,7 +12,7 @@ The raw data files are not included in this repository due to their large size.
 | URL | https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE155698 |
 | Paper | Peng et al. (2019) Cell Reports |
 | Cells | 57,530 |
-| Samples | 24 PDAC tumour + 11 normal pancreas |
+| Samples | 17 PDAC tumour + 3 normal pancreas |
 | Species | Human (Homo sapiens) |
 | Format | 10x Genomics Matrix Market (.mtx) |
 
