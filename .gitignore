@@ -22,3 +22,20 @@ __pycache__/
 # System
 .DS_Store
 *.swp
+
+# Large data files — never push
+data/
+results/*.h5ad
+results/adata_*.h5ad
+
+# Keep figures
+!results/figures/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
+.env
