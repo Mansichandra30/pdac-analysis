@@ -134,8 +134,9 @@ pdac-scrna-seq/
 ├── pipeline/
 │   ├── main.nf
 │   ├── nextflow.config
-│   └── Dockerfile
-│   └── envs/
+│   ├── Dockerfile
+│   ├── envs/
+│   └──README.md
 ├── data/
 │   └── README.md
 └── results/
