@@ -15,7 +15,7 @@ identifying 25 distinct cell populations across 47,166 cells.
 This project reanalyses the largest publicly available PDAC single-cell dataset 
 (GSE155698, Peng et al. 2019) using modern methods to characterise the tumour 
 microenvironment. Pancreatic ductal adenocarcinoma has a 12% five-year survival 
-rate — one of the worst of any cancer — largely because it is diagnosed late and 
+rate one of the worst of any cancer largely because it is diagnosed late and 
 its tumour microenvironment actively suppresses immune responses.
 
 The pipeline processes 18 samples (15 tumour + 3 adjacent normal) through:
