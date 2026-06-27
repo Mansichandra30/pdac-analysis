@@ -224,6 +224,3 @@ This project is for research and educational purposes only. Results reproduce an
 **Author:** Mansi Chandra
 **Field:** Bioinformatics
 
-
-**Author**: Mansi Chandra  
-**Field**: Bioinformatics
