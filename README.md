@@ -7,7 +7,7 @@ identifying 25 distinct cell populations across 47,166 cells.
 ![Python](https://img.shields.io/badge/Python-3.11-blue)
 ![Scanpy](https://img.shields.io/badge/Scanpy-1.10.4-green)
 ![AnnData](https://img.shields.io/badge/AnnData-0.11.3-orange)
-![License](https://img.shields.io/badge/License-MIT-brightgreen)
+
 ---
 
 ## 📋 Overview
