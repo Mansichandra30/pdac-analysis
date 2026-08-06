@@ -1,0 +1,60 @@
+# === Raw / large data files ===
+# Never commit sequencing data, matrices, or archives — track provenance in data/README.md instead
+data/**/*.h5
+data/**/*.tar
+data/**/*.tar.gz
+data/**/*.gz
+data/**/*.h5ad
+data/**/*.rds
+data/**/*.RData
+data/**/*.loom
+data/**/*fragments.tsv*
+data/**/*.mtx
+data/**/*.mtx.gz
+!data/README.md
+!data/**/README.md
+ 
+# === Results (regenerable, often large) ===
+results/figures/*
+results/tables/*
+!results/figures/.gitkeep
+!results/tables/.gitkeep
+ 
+# === R ===
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+renv/library/
+renv/staging/
+renv/python/
+*.Rproj
+ 
+# === Python ===
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.venv/
+venv/
+.conda/
+ 
+# === Jupyter / notebook outputs (keep source, drop heavy outputs if desired) ===
+*.ipynb_checkpoints
+ 
+# === OS / editor cruft ===
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+ 
+# === Nextflow ===
+.nextflow/
+.nextflow.log*
+work/
+out/
+ 
+# === Environment secrets (just in case) ===
+.env
+*.pem
+ 
