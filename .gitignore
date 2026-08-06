@@ -1,41 +1,60 @@
-# Data — too large for git, use Zenodo/DVC
-data/raw/
-data/processed/*.h5ad
-
-# Keep external marker lists and small reference files
-!data/external/
-
-# Jupyter checkpoints
-.ipynb_checkpoints/
-**/.ipynb_checkpoints/
-
-# Python
-__pycache__/
-*.pyc
-.env
-*.egg-info/
-
-# R
+# === Raw / large data files ===
+# Never commit sequencing data, matrices, or archives — track provenance in data/README.md instead
+data/**/*.h5
+data/**/*.tar
+data/**/*.tar.gz
+data/**/*.gz
+data/**/*.h5ad
+data/**/*.rds
+data/**/*.RData
+data/**/*.loom
+data/**/*fragments.tsv*
+data/**/*.mtx
+data/**/*.mtx.gz
+!data/README.md
+!data/**/README.md
+ 
+# === Results (regenerable, often large) ===
+results/figures/*
+results/tables/*
+!results/figures/.gitkeep
+!results/tables/.gitkeep
+ 
+# === R ===
+.Rproj.user/
 .Rhistory
 .RData
-
-# System
-.DS_Store
-*.swp
-
-# Large data files — never push
-data/
-results/*.h5ad
-results/adata_*.h5ad
-
-# Keep figures
-!results/figures/
-
-# Jupyter checkpoints
-.ipynb_checkpoints/
-**/.ipynb_checkpoints/
-
-# Python cache
+.Ruserdata
+renv/library/
+renv/staging/
+renv/python/
+*.Rproj
+ 
+# === Python ===
 __pycache__/
-*.pyc
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.venv/
+venv/
+.conda/
+ 
+# === Jupyter / notebook outputs (keep source, drop heavy outputs if desired) ===
+*.ipynb_checkpoints
+ 
+# === OS / editor cruft ===
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+ 
+# === Nextflow ===
+.nextflow/
+.nextflow.log*
+work/
+out/
+ 
+# === Environment secrets (just in case) ===
 .env
+*.pem
+ 
